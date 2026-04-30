@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+    <!--------------------header-------------------->
+    <header class="header">
+        <a href="#"><img class="l1" src="./IMAGE/logo.png" alt="logo"></a>
+    <div class="navMenu" id="navMenu">
+        <i class='bx bx-window-close' onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            
+        </ul>
+    </div>
+        <i class='bx bx-menu' onclick="openMenu()"></i>
+</header>
+
+ <!-------------------- sub-header session -------------------->
+<section class="sub-header" id="sub-header">
+<h1><span>Our</span> Services</h1>
+</section>
+
+
+
+<!--------------------services session-------------------->
+<section class="services" id="services">
+    <div class="text-title">
+        <h2><span>What we</span> Offer </h2>
+    </div>
+    <div class="services-content">
+        <div class="box">
+            <div class="icons">
+                <i class="bx bx-code"></i>
+            </div>
+            <h3>Rabbit Sales</h3>
+            <p>At zain Farm, we offer healthy, well-nourished rabbits suitable for meat production, breeding, or as pets. Each 
+                rabbit is raised in a clean and controlled environment, ensuring proper growth, disease prevention,
+                and overall quality. We prioritize customer satisfaction by providing only strong and active rabbits that 
+                meet high standards.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+
+          <div class="box">
+            <div class="icons">
+                <i class="bx bx-devices"></i>
+            </div>
+            <h3>Breeding & Supply</h3>
+            <p>We specialize in the breeding of high-quality rabbit species using modern and efficient 
+                farming techniques. Our breeding program focuses on productivity, health, and fast growth 
+                rates. We also supply rabbits in bulk to farmers, businesses, and individuals looking to 
+                start or expand their own farms, ensuring consistency and reliability in every delivery.
+            </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+
+          <div class="box">
+            <div class="icons">
+                <i class="bx bx-pen"></i>
+            </div>
+            <h3>Farm Training & Consultation</h3>
+            <p>Zain Farm offers practical training and expert guidance for individuals interested in rabbit farming. 
+                whether you are a beginner or looking to improve your existing farm, we provide step-by-step support 
+                on housing, feeding, disease control, and management practices. Our goal is to equip you with the 
+                knowledge and confidence to run a successful and profitable rabbit  farming business.
+            </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </div>
+</section>
+
+<section class="others" >
+    <div class="sub-text-title">
+        <h2><span>Other</span> Services</h2><br>
+         <img src="./IMAGE/l1.png" alt="logo">
+    </div>
+    <div class="others-img">
+        <img src="#" alt="">
+        <span class="circle-spin"></span>
+    </div>
+    <div class="others-text">
+        <h3><span>Welcome to</span> Zain Rabbit Farm,</h3><br>
+        <p> <span>Where We </span> deliver healthy, well-bred rabbits using modern and hygenic farming practices. 
+        Our focus on quality, affordability, and expert guidance ensures you get reliable results every time. 
+        We are committed to excellence and building lasting trust with every customer. SO </p>
+    </div>
+    <div>
+        <a href="#" class="btn">Order now and start your farm journey.</a>
+    </div>
+</section>
+
+
+<!--------------------footer-------------------->
+<footer class="footer">
+    <div class="attribution">
+        <p>Design with <i class='bx bx-heart'></i> By Abd Jabar</p>
+    </div>
+    <div class="move-up">
+        <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>
+    </div>
+</footer>
+<!-----JS for toggle menu----->
+<script>
+    var navMenu = document.getElementById("navMenu");
+    
+    function openMenu() {
+        navMenu.style.right ="0"
+    }
+    function closeMenu()  {
+        navMenu.style.right = "-200px";
+    }
+    </script>
+
+</body> 
+</html>
